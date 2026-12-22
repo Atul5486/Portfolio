@@ -6,7 +6,7 @@ const experiences = [
     type: "experience",
     role: "InfoBeans Foundation",
     company: "Trainee",
-    duration: "2025 - present",
+    duration: "July 2025 - June 2026",
     description:
       "Currently working as a Trainee at InfoBeans Foundation , gaining hands-on experience in developing Java full-stack web applications using Java, Spring, SpringBoot, Hibernate,React js, Mongodb, MYSQL.",
   },

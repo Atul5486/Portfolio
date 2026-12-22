@@ -6,7 +6,10 @@ import {
   FaJsSquare,
   FaGitAlt,
   FaGithub,
-  FaDocker
+  FaDocker,
+  FaAngular,
+  FaJenkins,
+  FaAws,
 } from "react-icons/fa";
 import {
   SiHibernate,
@@ -19,6 +22,9 @@ import {
   SiFramer,
   SiApachekafka,
   SiRedux,
+  SiGithubactions,
+  SiKubernetes,
+  SiNginx,
 } from "react-icons/si";
 import { DiNodejsSmall,DiRedis } from "react-icons/di";
 import { motion, useMotionValue } from "framer-motion";
@@ -29,23 +35,30 @@ export default function Skills() {
     { icon: <FaHtml5 />, name: "HTML" },
     { icon: <FaCss3 />, name: "CSS" },
     { icon: <FaJsSquare />, name: "Javascript" },
-    { icon: <FaJava />, name: "Java" },
-    { icon: <SiHibernate />, name: "Hibernate" },
-    { icon: <SiSpring />, name: "Spring" },
-    { icon: <SiSpringboot />, name: "Springboot" },
     { icon: <FaReact />, name: "React" },
+    { icon: <FaAngular />, name: "Angular" },
     { icon: <SiTailwindcss />, name: "Tailwind CSS" },
     { icon: <SiFramer />, name: "Framer Motion" },
     { icon: <DiNodejsSmall />, name: "Node.js" },
     { icon: <SiExpress />, name: "Express.js" },
+    { icon: <FaJava />, name: "Java" },
+    { icon: <SiHibernate />, name: "Hibernate" },
+    { icon: <SiSpring />, name: "Spring" },
+    { icon: <SiSpring />, name: "Spring AI" },
+    { icon: <SiSpringboot />, name: "Springboot" },
     { icon: <SiMongodb />, name: "MongoDB" },
     { icon: <SiMysql />, name: "MYSQL" },
     { icon: <FaGitAlt />, name: "Git" },
     { icon: <FaGithub />, name: "Github" },
+    { icon: <SiGithubactions />, name: "Github Actions" },
     { icon: <FaDocker />, name: "Docker" },
     { icon: <DiRedis />, name: "Redis" },
     { icon: <SiApachekafka />, name: "Apache Kafka" },
+    { icon: <FaJenkins />, name: "Jenkins" },
+    { icon: <FaAws />, name: "AWS" },
     { icon: <SiRedux />, name: "Redux" },
+    { icon: <SiKubernetes />, name: "Kubernetes" },
+    { icon: <SiNginx />, name: "Nginx" },
   ];
   const repeated = [...skills, ...skills];
 
